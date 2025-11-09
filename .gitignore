@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.pnpm-store/
+.husky/_/
+.DS_Store
+logs/
+run/
+coverage/
+*.log
+
+# Editor directories and files
+.idea/
+.vscode/
+*.swp
