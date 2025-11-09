@@ -5,6 +5,8 @@ export default (appInfo: EggAppInfo) => {
 
   config.keys = `${appInfo.name}_docker_app_store_secret`;
 
+  config.middleware = ['responseFormatter'];
+
   config.security = {
     csrf: {
       enable: false,

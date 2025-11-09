@@ -25,3 +25,10 @@
 - [x] 初始化后端项目
 - [x] 配置 ESLint + Prettier
 - [x] 配置 Husky
+
+## 后端现状
+
+- 全局中间件 `responseFormatter` 提供统一响应包装，支持 `ApiError` 与 `ResponseRaw`
+- 示例接口：
+  - `GET /` 返回 `{ code: 0, msg: 'success', data: 'hello world' }`
+  - `GET /raw` 返回原始 `<h1>Hello world</h1>`
